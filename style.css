@@ -1,0 +1,297 @@
+
+/* RESET ET STYLES GÉNÉRAUX */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: white;
+color: black;
+line-height: 1.6;
+}
+
+/* COULEURS PRINCIPALES : NOIR, JAUNE, BLANC */
+.container {
+max-width: 1100px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+/* HEADER (noir) */
+header {
+background-color: black;
+color: white;
+padding: 20px 0;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+header .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+}
+
+.logo h1 {
+font-size: 1.8rem;
+letter-spacing: 1px;
+}
+
+.logo p {
+font-size: 0.8rem;
+color: #f3b33d; /* jaune */
+}
+
+nav ul {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+nav a {
+text-decoration: none;
+color: white;
+font-weight: bold;
+transition: color 0.3s;
+}
+
+nav a:hover {
+color: #f3b33d; /* jaune */
+}
+
+/* BOUTONS ET LIENS JAUNES */
+.btn {
+display: inline-block;
+background-color: #f3b33d;
+color: black;
+padding: 10px 25px;
+text-decoration: none;
+font-weight: bold;
+border-radius: 30px;
+transition: background 0.3s, transform 0.1s;
+border: none;
+cursor: pointer;
+}
+
+.btn:hover {
+background-color: #e09e1e;
+transform: scale(1.02);
+}
+
+/* SECTIONS */
+section {
+padding: 60px 0;
+border-bottom: 1px solid #eee;
+}
+
+section:last-child {
+border-bottom: none;
+}
+
+h2 {
+font-size: 2.2rem;
+margin-bottom: 30px;
+color: black;
+border-left: 5px solid #f3b33d;
+padding-left: 15px;
+}
+
+h3 {
+margin: 20px 0 10px;
+color: black;
+}
+
+/* ACCUEIL */
+.hero {
+background-color: black;
+color: white;
+text-align: center;
+padding: 80px 0;
+margin-bottom: 0;
+}
+
+.hero h2 {
+color: #f3b33d;
+border-left: none;
+font-size: 2.8rem;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 1.2rem;
+max-width: 700px;
+margin: 0 auto 25px;
+}
+
+/* À PROPOS */
+.about-grid {
+display: flex;
+gap: 40px;
+align-items: center;
+flex-wrap: wrap;
+}
+
+.about-text {
+flex: 2;
+}
+
+.about-image {
+flex: 1;
+text-align: center;
+}
+
+.about-image img {
+width: 100%;
+max-width: 250px;
+border-radius: 50%;
+border: 4px solid #f3b33d;
+background-color: #f0f0f0;
+}
+
+/* SERVICES */
+.services-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+margin-top: 20px;
+}
+
+.service-card {
+background: #fafafa;
+padding: 25px;
+border-radius: 12px;
+flex: 1 1 280px;
+border-top: 4px solid #f3b33d;
+transition: box-shadow 0.2s;
+}
+
+.service-card h3 {
+margin-top: 0;
+}
+
+/* PROJETS */
+.projects-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+}
+
+.project-card {
+background: #fafafa;
+border-radius: 12px;
+overflow: hidden;
+flex: 1 1 300px;
+transition: transform 0.2s;
+}
+
+.project-card:hover {
+transform: translateY(-5px);
+}
+
+.project-img {
+background-color: #ddd;
+height: 180px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 0.9rem;
+color: #555;
+}
+
+.project-info {
+padding: 20px;
+}
+
+.project-info h3 {
+margin: 0 0 10px;
+}
+
+.project-tech {
+font-size: 0.8rem;
+color: #f3b33d;
+font-weight: bold;
+}
+
+.project-link {
+margin-top: 15px;
+display: inline-block;
+color: black;
+text-decoration: none;
+font-weight: bold;
+border-bottom: 2px solid #f3b33d;
+}
+
+/* CONTACT */
+.contact-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 40px;
+}
+
+.contact-form {
+flex: 2;
+}
+
+.contact-info {
+flex: 1;
+background: #f9f9f9;
+padding: 20px;
+border-radius: 12px;
+}
+
+.contact-info p {
+margin: 15px 0;
+}
+
+input, textarea {
+width: 100%;
+padding: 12px;
+margin: 8px 0 16px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-family: inherit;
+}
+
+textarea {
+resize: vertical;
+}
+
+footer {
+background-color: black;
+color: white;
+text-align: center;
+padding: 25px 0;
+font-size: 0.9rem;
+}
+
+footer a {
+color: #f3b33d;
+text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+header .container {
+flex-direction: column;
+gap: 15px;
+}
+nav ul {
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+}
+.hero h2 {
+font-size: 2rem;
+}
+.about-grid {
+flex-direction: column;
+}
+h2 {
+font-size: 1.8rem;
+}
+}
